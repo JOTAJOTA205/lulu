@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia dos Namorados ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ff4d6d, #ff8fa3);
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: white;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.15);
+        padding: 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        max-width: 600px;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 1.3em;
+        line-height: 1.6;
+    }
+
+    .heart {
+        font-size: 4em;
+        animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+        50% {
+            transform: scale(1.2);
+        }
+    }
+   .galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.foto {
+    position: relative;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.foto p {
+    display: none;
+    margin-top: 10px;
+    max-width: 180px;
+    font-size: 14px;
+}
+
+.foto:hover p {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1> PARA MINHA NEGA </h1>
+
+    <p>
+        Meu amor, cada momento ao seu lado torna meus dias mais felizes.
+        Obrigado por fazer parte da minha vida e por compartilhar tantos
+        momentos especiais comigo.
+    </p>
+
+    <p>
+        Te amo hoje, amanhã e para sempre! ❤️
+    </p>
+<h2>Nossos Momentos ❤️</h2>
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Feliz Dia dos Namorados</h1>
+
+    <p>
+        Meu amor, cada momento ao seu lado torna meus dias mais felizes.
+    </p>
+
+    <p>
+        Te amo hoje, amanhã e para sempre! ❤️
+    </p>
+
+    <!-- COLE O CÓDIGO DAS FOTOS AQUI -->
+
+    <h2>Nossos Momentos ❤️</h2>
+
+    <div class="galeria">
+        <div class="foto">
+            <img src="MOMENTO 01.jpeg" alt="Momento 1">
+            <p>Esse foi um dos dias mais especiais da minha vida. ❤️</p>
+        </div>
+
+        <div class="foto">
+            <img src="MOMENTO 02.jpeg" alt="Momento 2">
+            <p>Aqui guardamos uma lembrança que sempre vou carregar comigo. 💕</p>
+        </div>
+
+        <div class="foto">
+            <img src="MOMENTO 03.jpeg" alt="Momento 3">
+            <p>Não importa onde estamos, desde que seja ao seu lado, tudo fica melhor. 💖</p>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
